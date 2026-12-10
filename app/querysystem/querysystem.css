@@ -1,0 +1,57 @@
+@layer base {
+  .querysystem-root *,
+  .querysystem-root ::before,
+  .querysystem-root ::after,
+  .querysystem-root ::backdrop,
+  .querysystem-root ::file-selector-button {
+    border-color: #e5e7eb;
+  }
+
+  .querysystem-root button,
+  .querysystem-root [role="button"] {
+    cursor: pointer;
+  }
+}
+
+html:has(.querysystem-root) {
+  color-scheme: light;
+  scroll-behavior: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body:has(.querysystem-root) {
+  background-color: #f9fafb;
+  color: #111827;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  caret-color: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body:has(.querysystem-root)::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+body:has(.querysystem-root)::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+
+body:has(.querysystem-root)::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.querysystem-root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+.querysystem-root ::selection {
+  background-color: #dbeafe;
+  color: #171717;
+}
+
+.querysystem-root :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: revert;
+  outline-offset: revert;
+}
